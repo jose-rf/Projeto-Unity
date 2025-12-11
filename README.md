@@ -54,4 +54,3 @@ O código-fonte principal está na pasta `Assets/Scripts`.
 | `EnemyMovement.cs` | Movimento simples do inimigo (vai e volta). |
 | `GameManager.cs` | Gerencia a pontuação, o sistema de vidas, o estado de Game Over e a reinicialização da cena. |
 
-**Observação:** O projeto base já contém assets visuais e de áudio. As modificações foram feitas apenas nos scripts C# para simplificar a lógica e atender aos requisitos do trabalho.
